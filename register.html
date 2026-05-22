@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Create Account - MallowBites</title>
+    <link rel="stylesheet" href="style.css">
+    <style>
+        body.login-bg { background: #f7f7f7; min-height: 100vh; display: flex; align-items: center; justify-content: center; }
+        .login-container { background: #fff; border-radius: 24px; box-shadow: 0 8px 32px rgba(30,127,199,0.13); padding: 48px 36px 36px 36px; max-width: 400px; width: 100%; text-align: center; }
+        .login-title { font-size: 2rem; font-weight: 900; color: #0a2a47; margin-bottom: 18px; }
+        .login-input { width: 100%; padding: 14px 18px; border-radius: 16px; border: 1.5px solid #7fd3f7; margin-bottom: 18px; font-size: 1.1rem; outline: none; }
+        .login-btn { background: #2bb6e6; color: #fff; font-weight: 700; font-size: 1.2rem; border: none; border-radius: 20px; padding: 12px 32px; cursor: pointer; box-shadow: 0 2px 8px rgba(0,0,0,0.10); transition: background 0.2s, color 0.2s; }
+        .login-btn:hover { background: #0a2a47; color: #fff; }
+        .login-link { display: block; margin-top: 18px; color: #2bb6e6; text-decoration: none; font-weight: 700; }
+        .login-link:hover { text-decoration: underline; }
+    </style>
+</head>
+<body class="login-bg">
+    <div class="login-container">
+        <div class="login-title">Create Your Account</div>
+        <form action="register.php" method="post">
+            <input type="text" name="username" class="login-input" placeholder="Username" required>
+            <input type="email" name="email" class="login-input" placeholder="Email" required>
+            <input type="password" name="password" class="login-input" placeholder="Password" required>
+            <input type="password" name="confirm_password" class="login-input" placeholder="Confirm Password" required>
+            <button type="submit" class="login-btn">Register</button>
+        </form>
+        <a href="login.html" class="login-link">Already have an account? Sign in</a>
+    </div>
+</body>
+</html>
